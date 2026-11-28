@@ -813,6 +813,12 @@
       "item": "d7283591-a401-4fc3-abc8-930202c6f11b",
       "image": null,
       "title": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period."
+    },
+    {
+      "date": "2026-11-28",
+      "item": "9b792a47-16d0-4c91-a9fa-ea1d926131ef",
+      "image": null,
+      "title": "A translational platform for brain-computer interfaces and adaptive neuromodulation: technical characterization, long-term validation, and implementation of the CorTec Brain Interchange-BCI2000 ecosystem."
     }
   ]
 }
