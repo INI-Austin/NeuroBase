@@ -837,6 +837,12 @@
       "item": "a97e7b90-3115-4a0f-b12d-3b43b9012e83",
       "image": null,
       "title": "Brain implant startup pauses trials"
+    },
+    {
+      "date": "2026-12-03",
+      "item": "d4525e2b-619b-420d-9d14-c54338fdf281",
+      "image": null,
+      "title": "An Inpainting Framework for Restoring the Fidelity of Electrocorticography Signals for Invasive Brain Computer Interfaces."
     }
   ]
 }
