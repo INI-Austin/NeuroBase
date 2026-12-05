@@ -9,7 +9,7 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_The_Modular_Prosthetic_Limb_(MPL)..jpg",
     "image_w": 2000,
     "image_h": 1333,
-    "image_checked_at": "2026-12-04T15:43:03.694Z",
+    "image_checked_at": "2026-12-05T16:22:36.845Z",
     "title": "Long-term independent use of an intracortical brain-computer interface for speech and cursor control.",
     "authors": [
       "Nicholas S Card",
@@ -51,11 +51,11 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.99761034,
-    "fwci": 23.5636,
-    "citedBy": 24,
+    "pctile": 0.99770461,
+    "fwci": 25.41,
+    "citedBy": 25,
     "relevance": 9,
-    "significance": "The Utah array is the workhorse intracortical electrode for high-performance brain-computer interfaces, yet comprehensive, multi-user longitudinal data on its stability and function over years has been scarce. This study provides systematic assessment of decoding accuracy, signal quality, and array longevity across many individuals over two decades, filling a major evidence gap. For neurotech developers and clinicians, these real-world durability metrics are foundational to predicting device lifespan, planning patient expectations, and guiding engineering improvements for next-generation implants."
+    "significance": "The Utah array has become a gold standard for high-performance BCIs enabling paralyzed individuals to control cursors and robotic limbs, but most published studies report results from one or two subjects over short timeframes. This study provides the first systematic, multi-subject assessment of how array performance, signal quality, and decoding accuracy evolve over two decades of continuous implantation. Such longitudinal data is landmark for neurotechnology because it directly informs device reliability, maintenance requirements, and realistic expectations for clinical BCI systems, making it essential for designing next-generation implant materials and packaging."
   },
   {
     "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
@@ -72,8 +72,8 @@
     "doi": "10.1016/j.isci.2026.117706",
     "url": "https://doi.org/10.1016/j.isci.2026.117706",
     "publishedAt": "2026-09-30",
-    "pctile": 0.9942593,
-    "fwci": 21.8855,
+    "pctile": 0.99438297,
+    "fwci": 22.2689,
     "citedBy": 5,
     "relevance": 7,
     "significance": ""
@@ -216,8 +216,8 @@
     "doi": "10.1371/journal.pbio.3004012",
     "url": "https://doi.org/10.1371/journal.pbio.3004012",
     "publishedAt": "2026-11-03",
-    "pctile": 0.96237615,
-    "fwci": 7.9953,
+    "pctile": 0.96174296,
+    "fwci": 7.8779,
     "citedBy": 3,
     "relevance": 6,
     "significance": ""
@@ -250,8 +250,8 @@
     "doi": "10.1159/000551355",
     "url": "https://doi.org/10.1159/000551355",
     "publishedAt": "2026-11-16T00:00:00.000Z",
-    "pctile": 0.95688885,
-    "fwci": 6.7044,
+    "pctile": 0.95595877,
+    "fwci": 6.6298,
     "citedBy": 3,
     "relevance": 7,
     "significance": "MRI-guided focused ultrasound ablation and deep brain stimulation are both established neurotechnologies for movement disorders. This case series investigates whether patients who have undergone permanent ultrasound lesioning can safely receive implanted DBS systems, a clinically important compatibility question. The work directly addresses the hardware, safety protocols, and clinical decision-making required when deploying multiple neurotech modalities sequentially in the same patient."
@@ -286,8 +286,8 @@
     "doi": "10.1073/pnas.2610803123",
     "url": "https://doi.org/10.1073/pnas.2610803123",
     "publishedAt": "2026-11-02",
-    "pctile": 0.95030303,
-    "fwci": 6.0088,
+    "pctile": 0.95046562,
+    "fwci": 6.0134,
     "citedBy": 4,
     "relevance": 6,
     "significance": ""
@@ -304,8 +304,8 @@
     "doi": "10.1016/j.neunet.2026.109861",
     "url": "https://doi.org/10.1016/j.neunet.2026.109861",
     "publishedAt": "2026-11-04",
-    "pctile": 0.95029064,
-    "fwci": 6.2317,
+    "pctile": 0.94944008,
+    "fwci": 6.1554,
     "citedBy": 3,
     "relevance": 6,
     "significance": ""
@@ -326,8 +326,8 @@
     "doi": "10.1038/s41398-026-04319-5",
     "url": "https://doi.org/10.1038/s41398-026-04319-5",
     "publishedAt": "2026-08-13",
-    "pctile": 0.92343434,
-    "fwci": 4.5066,
+    "pctile": 0.92292451,
+    "fwci": 4.5101,
     "citedBy": 3,
     "relevance": 8,
     "significance": ""
