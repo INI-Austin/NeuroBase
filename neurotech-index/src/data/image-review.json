@@ -3110,6 +3110,13 @@
       "title": "BrainSpec",
       "why": "where is the subject",
       "at": "2026-12-03"
+    },
+    {
+      "url": "https://i2-prod.dailystar.co.uk/article37926731.ece/ALTERNATES/s1200d/1_ALS-Cyborg-Youtube-1jpeg.jpg",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-06"
     }
   ],
   "note": "Picture decisions made by looking at the picture, and the queue of pictures still waiting for one. Written by the daily reviewer (neurotech-index/docs/home-image-review.md) and read by scripts/lib/review.js. No script in this repo calls a model API; this file is where the judgement comes from. Unreviewed means no."
