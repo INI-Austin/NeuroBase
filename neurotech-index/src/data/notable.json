@@ -9,7 +9,7 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_The_Modular_Prosthetic_Limb_(MPL)..jpg",
     "image_w": 2000,
     "image_h": 1333,
-    "image_checked_at": "2026-12-06T16:22:27.772Z",
+    "image_checked_at": "2026-12-07T20:27:40.187Z",
     "title": "Long-term independent use of an intracortical brain-computer interface for speech and cursor control.",
     "authors": [
       "Nicholas S Card",
@@ -29,8 +29,8 @@
     "doi": "10.1038/s41591-026-04414-6",
     "url": "https://doi.org/10.1038/s41591-026-04414-6",
     "publishedAt": "2026-06-15T00:00:00.000Z",
-    "pctile": 0.9995249,
-    "fwci": 64.5514,
+    "pctile": 0.99952559,
+    "fwci": 63.7552,
     "citedBy": 43,
     "relevance": 9,
     "significance": "While laboratory BCIs have decoded speech and cursor control with impressive accuracy, they have required constant technical supervision and lab environments, blocking real clinical translation. This work demonstrates that an intracortical BCI system can be operated independently by a patient at home for extended periods, supporting both naturalistic speech decoding and digital cursor control without expert oversight. This is a landmark proof of concept that addresses the critical gap between research prototypes and practical, patient-independent neurotechnology, showing that implantable BCIs can deliver genuine functional benefit and usability in real life, not just in controlled settings.",
@@ -55,7 +55,7 @@
     "fwci": 25.41,
     "citedBy": 25,
     "relevance": 9,
-    "significance": "This is a rare, systematic assessment of intracortical electrode array performance across multiple subjects and two decades, moving beyond the typical single-patient case reports that dominate BCI literature. The Utah array has been foundational to high-performance BCIs enabling cursor control, prosthetic limb operation, and communication, yet questions about durability, signal stability, and practical longevity have persisted. This comprehensive analysis provides essential real-world validation data on array reliability and decoding performance, directly informing device design, clinical deployment timelines, and regulatory decisions for implantable brain-computer interfaces."
+    "significance": "The Utah microelectrode array is a cornerstone implanted neurotechnology enabling high-performance motor BCIs for paralyzed individuals. This study moves beyond single-case reports to systematically assess longevity, signal quality, and day-to-day stability across a cohort over two decades, addressing critical questions about whether these devices remain functional and reliable over years of continuous use. For the field, this real-world performance data is essential for validating long-term implant viability and informing clinical decision-making."
   },
   {
     "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
@@ -140,8 +140,8 @@
     "doi": "10.1038/s41593-026-02446-2",
     "url": "https://doi.org/10.1038/s41593-026-02446-2",
     "publishedAt": "2026-09-14T00:00:00.000Z",
-    "pctile": 0.98426583,
-    "fwci": 10.7586,
+    "pctile": 0.98387007,
+    "fwci": 10.6259,
     "citedBy": 7,
     "relevance": 9,
     "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
@@ -326,8 +326,8 @@
     "doi": "10.1038/s41398-026-04319-5",
     "url": "https://doi.org/10.1038/s41398-026-04319-5",
     "publishedAt": "2026-08-13",
-    "pctile": 0.92292451,
-    "fwci": 4.5101,
+    "pctile": 0.92223212,
+    "fwci": 4.4858,
     "citedBy": 3,
     "relevance": 8,
     "significance": ""
