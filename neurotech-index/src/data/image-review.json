@@ -3131,6 +3131,41 @@
       "title": null,
       "why": "unreviewed",
       "at": "2026-12-07"
+    },
+    {
+      "url": "https://neurosciencenews.com/files/2026/12/ai-seizures-neuroscience-1155x770.jpg",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-08"
+    },
+    {
+      "url": "https://singularityhub.com/uploads/2026/12/neuralink-brain-computer-interface.jpeg?auto=webp",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-08"
+    },
+    {
+      "url": "https://mmx.prnewswire.com/media/MS2050153/Cognixion-hmi-roadmap.jpg?id=OA3121079&p=original",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-08"
+    },
+    {
+      "url": "https://bl-i.thgim.com/public/incoming/5zukfl/article71792733.ece/alternates/LANDSCAPE_1200/IMG_iStock-1331692557.jp_2_1_G79IBV8P.jpg",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-08"
+    },
+    {
+      "url": "https://neurosciencenews.com/files/2026/12/ai-seizures-neuroscience.jpg",
+      "item": "6832df3b-eed0-4c73-b704-076a40f5719f",
+      "title": "AI Tool Maps Shared Brain States Across People to Predict Seizures",
+      "why": "the photograph this outlet ran",
+      "at": "2026-12-08"
     }
   ],
   "note": "Picture decisions made by looking at the picture, and the queue of pictures still waiting for one. Written by the daily reviewer (neurotech-index/docs/home-image-review.md) and read by scripts/lib/review.js. No script in this repo calls a model API; this file is where the judgement comes from. Unreviewed means no."
