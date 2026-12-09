@@ -9,7 +9,7 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_The_Modular_Prosthetic_Limb_(MPL)..jpg",
     "image_w": 2000,
     "image_h": 1333,
-    "image_checked_at": "2026-12-08T19:21:47.831Z",
+    "image_checked_at": "2026-12-09T21:51:36.025Z",
     "title": "Long-term independent use of an intracortical brain-computer interface for speech and cursor control.",
     "authors": [
       "Nicholas S Card",
@@ -29,8 +29,8 @@
     "doi": "10.1038/s41591-026-04414-6",
     "url": "https://doi.org/10.1038/s41591-026-04414-6",
     "publishedAt": "2026-06-15T00:00:00.000Z",
-    "pctile": 0.99963963,
-    "fwci": 63.5363,
+    "pctile": 0.99964121,
+    "fwci": 63.1516,
     "citedBy": 43,
     "relevance": 9,
     "significance": "While laboratory BCIs have decoded speech and cursor control with impressive accuracy, they have required constant technical supervision and lab environments, blocking real clinical translation. This work demonstrates that an intracortical BCI system can be operated independently by a patient at home for extended periods, supporting both naturalistic speech decoding and digital cursor control without expert oversight. This is a landmark proof of concept that addresses the critical gap between research prototypes and practical, patient-independent neurotechnology, showing that implantable BCIs can deliver genuine functional benefit and usability in real life, not just in controlled settings.",
@@ -51,11 +51,11 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.9977151,
-    "fwci": 25.1229,
+    "pctile": 0.99765108,
+    "fwci": 25.0081,
     "citedBy": 25,
     "relevance": 9,
-    "significance": "The Utah microelectrode array is the leading silicon platform for high-bandwidth brain-computer interfaces in motor control and communication, yet long-term performance trends across many patients have been poorly documented. This systematic 20-year study directly measures array longevity, decoding accuracy degradation, and day-to-day variability in real users, yielding critical data for predicting device lifetime, optimizing clinical protocols, and designing next-generation implants. This addresses a fundamental reliability question for clinical neurotechnology adoption."
+    "significance": "The Utah array is the most clinically deployed intracortical brain-computer interface electrode, yet long-term stability and performance data across multiple users have been scarce. This study provides a rare, large-scale longitudinal assessment of array longevity, signal quality, and decoding accuracy over decades, essential evidence for regulatory approval, clinical adoption, and device design. Understanding what actually happens to neural recordings and BCI performance in the brain over years directly informs next-generation implant materials, packaging, and algorithms."
   },
   {
     "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
@@ -140,8 +140,8 @@
     "doi": "10.1038/s41593-026-02446-2",
     "url": "https://doi.org/10.1038/s41593-026-02446-2",
     "publishedAt": "2026-09-14T00:00:00.000Z",
-    "pctile": 0.98387007,
-    "fwci": 10.6259,
+    "pctile": 0.98335771,
+    "fwci": 10.5253,
     "citedBy": 7,
     "relevance": 9,
     "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
@@ -250,8 +250,8 @@
     "doi": "10.1159/000551355",
     "url": "https://doi.org/10.1159/000551355",
     "publishedAt": "2026-11-16T00:00:00.000Z",
-    "pctile": 0.95595877,
-    "fwci": 6.6298,
+    "pctile": 0.95528724,
+    "fwci": 6.5442,
     "citedBy": 3,
     "relevance": 7,
     "significance": "MRI-guided focused ultrasound ablation and deep brain stimulation are both established neurotechnologies for movement disorders. This case series investigates whether patients who have undergone permanent ultrasound lesioning can safely receive implanted DBS systems, a clinically important compatibility question. The work directly addresses the hardware, safety protocols, and clinical decision-making required when deploying multiple neurotech modalities sequentially in the same patient."
@@ -304,8 +304,8 @@
     "doi": "10.1016/j.neunet.2026.109861",
     "url": "https://doi.org/10.1016/j.neunet.2026.109861",
     "publishedAt": "2026-11-04",
-    "pctile": 0.94944008,
-    "fwci": 6.1554,
+    "pctile": 0.94810164,
+    "fwci": 6.0564,
     "citedBy": 3,
     "relevance": 6,
     "significance": ""
