@@ -9,7 +9,7 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_The_Modular_Prosthetic_Limb_(MPL)..jpg",
     "image_w": 2000,
     "image_h": 1333,
-    "image_checked_at": "2026-12-09T21:51:36.025Z",
+    "image_checked_at": "2026-12-10T23:40:09.323Z",
     "title": "Long-term independent use of an intracortical brain-computer interface for speech and cursor control.",
     "authors": [
       "Nicholas S Card",
@@ -29,9 +29,9 @@
     "doi": "10.1038/s41591-026-04414-6",
     "url": "https://doi.org/10.1038/s41591-026-04414-6",
     "publishedAt": "2026-06-15T00:00:00.000Z",
-    "pctile": 0.99964121,
-    "fwci": 63.1516,
-    "citedBy": 43,
+    "pctile": 0.99967098,
+    "fwci": 64.0871,
+    "citedBy": 44,
     "relevance": 9,
     "significance": "While laboratory BCIs have decoded speech and cursor control with impressive accuracy, they have required constant technical supervision and lab environments, blocking real clinical translation. This work demonstrates that an intracortical BCI system can be operated independently by a patient at home for extended periods, supporting both naturalistic speech decoding and digital cursor control without expert oversight. This is a landmark proof of concept that addresses the critical gap between research prototypes and practical, patient-independent neurotechnology, showing that implantable BCIs can deliver genuine functional benefit and usability in real life, not just in controlled settings.",
     "image_license_url": null
@@ -51,11 +51,11 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.99765108,
-    "fwci": 25.0081,
+    "pctile": 0.99759377,
+    "fwci": 24.8865,
     "citedBy": 25,
     "relevance": 9,
-    "significance": "The Utah array is the most clinically deployed intracortical brain-computer interface electrode, yet long-term stability and performance data across multiple users have been scarce. This study provides a rare, large-scale longitudinal assessment of array longevity, signal quality, and decoding accuracy over decades, essential evidence for regulatory approval, clinical adoption, and device design. Understanding what actually happens to neural recordings and BCI performance in the brain over years directly informs next-generation implant materials, packaging, and algorithms."
+    "significance": "The Utah array is among the most widely used intracortical electrode systems for brain-computer interfaces, enabling cursor control, prosthetic limb operation, and communication in paralyzed patients. This study breaks new ground by reporting systematic, longitudinal performance data across multiple individuals over 20 years, revealing how decoding accuracy, electrode stability, and array longevity vary in real users. Such data are critical for neurotechnology practitioners designing next-generation implants, optimizing surgical placement, and setting realistic expectations for clinical translation and long-term patient outcomes."
   },
   {
     "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
@@ -72,8 +72,8 @@
     "doi": "10.1016/j.isci.2026.117706",
     "url": "https://doi.org/10.1016/j.isci.2026.117706",
     "publishedAt": "2026-09-30",
-    "pctile": 0.99440401,
-    "fwci": 21.9622,
+    "pctile": 0.99370688,
+    "fwci": 21.0561,
     "citedBy": 5,
     "relevance": 7,
     "significance": ""
@@ -116,8 +116,8 @@
     "doi": "10.1016/j.neurom.2026.09.002",
     "url": "https://doi.org/10.1016/j.neurom.2026.09.002",
     "publishedAt": "2026-09-17T00:00:00.000Z",
-    "pctile": 0.9892638,
-    "fwci": 16.9991,
+    "pctile": 0.98905624,
+    "fwci": 16.7695,
     "citedBy": 4,
     "relevance": 5,
     "significance": "These consensus guidelines from the North American Neuromodulation Society define indication-specific evidence standards and labeling recommendations for implantable PNS devices, clarifying the regulatory and clinical landscape. Standardized guidelines reduce uncertainty for device manufacturers and clinicians, facilitating market deployment and reimbursement strategies. For neurotechnology companies and clinical teams, this establishes the framework for demonstrating safety and efficacy required to commercialize and scale peripheral nerve stimulation therapies."
@@ -176,8 +176,8 @@
     "doi": "10.1038/s41398-026-04298-7",
     "url": "https://doi.org/10.1038/s41398-026-04298-7",
     "publishedAt": "2026-07-24T00:00:00.000Z",
-    "pctile": 0.97461138,
-    "fwci": 8.774,
+    "pctile": 0.97410254,
+    "fwci": 8.6822,
     "citedBy": 4,
     "relevance": 7,
     "significance": "This work applies deep brain stimulation to a new psychiatric target (substantia nigra pars reticulata) for treatment-resistant schizophrenia, with acute outcome mapping using connectomics. It represents a clinically meaningful advance in understanding how DBS engages distributed brain networks to suppress symptoms, bridging device implantation with mechanistic circuit analysis. This directional progress in DBS applications and targeting refinement matters to practitioners developing psychiatric neuromodulation protocols."
@@ -197,8 +197,8 @@
     "doi": "10.1016/j.celrep.2026.118123",
     "url": "https://doi.org/10.1016/j.celrep.2026.118123",
     "publishedAt": "2026-10-01",
-    "pctile": 0.96600985,
-    "fwci": 7.4454,
+    "pctile": 0.96534557,
+    "fwci": 7.3907,
     "citedBy": 5,
     "relevance": 7,
     "significance": ""
@@ -293,24 +293,6 @@
     "significance": ""
   },
   {
-    "title": "A theory of multilevel interactive equilibrium in neuroAI.",
-    "authors": [
-      "Zhe Sage Chen",
-      "Yuchen Shen",
-      "Quanyan Zhu"
-    ],
-    "journal": "Neural Networks",
-    "pmid": "43008507",
-    "doi": "10.1016/j.neunet.2026.109861",
-    "url": "https://doi.org/10.1016/j.neunet.2026.109861",
-    "publishedAt": "2026-11-04",
-    "pctile": 0.94810164,
-    "fwci": 6.0564,
-    "citedBy": 3,
-    "relevance": 6,
-    "significance": ""
-  },
-  {
     "title": "Closed-loop transcranial electrical brain stimulation with fMRI: A proof-of-concept randomized trial of real-time fMRI-guided tACS optimization.",
     "authors": [
       "Ghazaleh Soleimani",
@@ -331,5 +313,25 @@
     "citedBy": 3,
     "relevance": 8,
     "significance": ""
+  },
+  {
+    "title": "Brain-computer interfaces and neuroprosthetics in the next era of neurosurgery.",
+    "authors": [
+      "Anton R Banta",
+      "Daniil Fedorov",
+      "Andrea Altilia",
+      "George G Malliaras",
+      "Damiano G Barone"
+    ],
+    "journal": "British Journal of Neurosurgery",
+    "pmid": "42296267",
+    "doi": "10.1080/02688697.2026.2682817",
+    "url": "https://doi.org/10.1080/02688697.2026.2682817",
+    "publishedAt": "2026-06-15T00:00:00.000Z",
+    "pctile": 0.90396287,
+    "fwci": 3.4258,
+    "citedBy": 3,
+    "relevance": 8,
+    "significance": "This review synthesizes advances in brain-computer interfaces and neuroprosthetic systems as they transition from research to clinical practice, covering implanted recording systems, decoding algorithms, surgical considerations, and restoration of motor, sensory, and communication function. For neurotechnology practitioners, it offers an authoritative overview of what has been validated clinically, what challenges remain, and where innovation is concentrated. The work directly bridges basic research and clinical deployment of neurotechnology systems."
   }
 ]

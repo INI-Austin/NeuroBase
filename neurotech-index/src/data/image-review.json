@@ -3166,6 +3166,13 @@
       "title": "AI Tool Maps Shared Brain States Across People to Predict Seizures",
       "why": "the photograph this outlet ran",
       "at": "2026-12-08"
+    },
+    {
+      "url": "https://www.sciencedaily.com/images/1920/brain-pulse-signal.webp",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-10"
     }
   ],
   "note": "Picture decisions made by looking at the picture, and the queue of pictures still waiting for one. Written by the daily reviewer (neurotech-index/docs/home-image-review.md) and read by scripts/lib/review.js. No script in this repo calls a model API; this file is where the judgement comes from. Unreviewed means no."
