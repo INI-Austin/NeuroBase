@@ -885,6 +885,12 @@
       "item": "c442c458-dd87-4e44-a929-8967848a7777",
       "image": null,
       "title": "Feasibility and state-dependent neurophysiological effects of intention-driven transcutaneous electrical spinal cord stimulation."
+    },
+    {
+      "date": "2026-12-12",
+      "item": "25af4d83-4b09-4974-9ca7-ba6dc5cb7c26",
+      "image": null,
+      "title": "An Inpainting Framework for Restoring the Fidelity of Electrocorticography Signals for Invasive Brain Computer Interfaces."
     }
   ]
 }
