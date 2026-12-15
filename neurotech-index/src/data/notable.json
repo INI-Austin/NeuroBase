@@ -14,11 +14,11 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.99801675,
-    "fwci": 25.7352,
+    "pctile": 0.99801922,
+    "fwci": 25.6864,
     "citedBy": 27,
     "relevance": 9,
-    "significance": "Utah microelectrode arrays are the most widely deployed intracortical neural recording system, enabling high-performance motor and speech BCIs in people with paralysis. This study provides the first systematic 20-year assessment of array longevity, signal quality, and decoding consistency across multiple users, directly validating the clinical viability and stability of this core neurotechnology platform. These long-term performance benchmarks are landmark data for device development, regulatory approval, and clinical adoption of intracortical BCIs."
+    "significance": "The Utah array is the most deployed intracortical electrode technology enabling high-performance BCIs for paralyzed patients, yet long-term performance data across multiple individuals and decades has been sparse. This study provides systematic evidence on array durability, decoding accuracy retention, and day-to-day stability over 20 years, directly informing clinical expectations and hardware improvement priorities. For the neurotechnology community, this represents landmark data on implant longevity that is essential for regulatory approval and device iteration."
   },
   {
     "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
@@ -35,8 +35,8 @@
     "doi": "10.1016/j.isci.2026.117706",
     "url": "https://doi.org/10.1016/j.isci.2026.117706",
     "publishedAt": "2026-09-30",
-    "pctile": 0.99336574,
-    "fwci": 20.6399,
+    "pctile": 0.9932236,
+    "fwci": 20.4263,
     "citedBy": 5,
     "relevance": 7,
     "significance": ""
@@ -315,8 +315,8 @@
     "doi": "10.1016/j.neuron.2026.10.016",
     "url": "https://doi.org/10.1016/j.neuron.2026.10.016",
     "publishedAt": "2026-11-01",
-    "pctile": 0.92467554,
-    "fwci": 4.3504,
+    "pctile": 0.92426107,
+    "fwci": 4.3362,
     "citedBy": 3,
     "relevance": 6,
     "significance": ""
