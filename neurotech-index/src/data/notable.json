@@ -1,5 +1,39 @@
 [
   {
+    "title": "EEG-FM-Compass: progress, benchmarking and future directions for EEG foundation models.",
+    "authors": [
+      "Dingkun Liu",
+      "Yuheng Chen",
+      "Zhu Chen",
+      "Zhenyao Cui",
+      "Yaozhi Wen",
+      "Jiayu An",
+      "Jingwei Luo",
+      "Dongrui Wu"
+    ],
+    "journal": "National Science Review",
+    "pmid": "43116121",
+    "doi": "10.1093/nsr/nwag466",
+    "url": "https://doi.org/10.1093/nsr/nwag466",
+    "publishedAt": "2026-08-03",
+    "pctile": 0.99841521,
+    "fwci": 25.6404,
+    "citedBy": 45,
+    "relevance": 8,
+    "significance": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/EEG_Hospital.png",
+    "image_kind": "photo",
+    "image_subject": "class",
+    "image_credit": "HannahDoverty",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "image_source": "commons",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:EEG_Hospital.png",
+    "image_w": 1136,
+    "image_h": 640,
+    "image_checked_at": "2026-12-16T17:52:12.219Z"
+  },
+  {
     "title": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period.",
     "authors": [
       "Nick V Hahn",
@@ -14,11 +48,11 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.99788876,
-    "fwci": 25.6527,
+    "pctile": 0.99782435,
+    "fwci": 25.5193,
     "citedBy": 27,
     "relevance": 9,
-    "significance": "The Utah array is the most deployed intracortical electrode technology enabling high-performance BCIs for paralyzed patients, yet long-term performance data across multiple individuals and decades has been sparse. This study provides systematic evidence on array durability, decoding accuracy retention, and day-to-day stability over 20 years, directly informing clinical expectations and hardware improvement priorities. For the neurotechnology community, this represents landmark data on implant longevity that is essential for regulatory approval and device iteration."
+    "significance": "The Utah microelectrode array has enabled high-performance motor BCIs for paralyzed individuals, but long-term reliability data across multiple users and implantation sites has been sparse. This comprehensive 20-year assessment systematically documents array longevity, decoding accuracy stability, and day-to-day variability, establishing whether intracortical arrays can support durable clinical-grade prosthetic control. For neurotech practitioners and clinicians, this longitudinal evidence is landmark validation that chronic implanted electrode arrays can sustain functional performance over decades, a prerequisite for FDA approval and widespread clinical deployment of neural prosthetics."
   },
   {
     "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
@@ -35,8 +69,8 @@
     "doi": "10.1016/j.isci.2026.117706",
     "url": "https://doi.org/10.1016/j.isci.2026.117706",
     "publishedAt": "2026-09-30",
-    "pctile": 0.9932236,
-    "fwci": 20.4263,
+    "pctile": 0.99308512,
+    "fwci": 20.1988,
     "citedBy": 5,
     "relevance": 7,
     "significance": ""
@@ -79,8 +113,8 @@
     "doi": "10.1016/j.neurom.2026.09.002",
     "url": "https://doi.org/10.1016/j.neurom.2026.09.002",
     "publishedAt": "2026-09-17T00:00:00.000Z",
-    "pctile": 0.98861306,
-    "fwci": 16.3305,
+    "pctile": 0.98850513,
+    "fwci": 16.1424,
     "citedBy": 4,
     "relevance": 5,
     "significance": "These consensus guidelines from the North American Neuromodulation Society define indication-specific evidence standards and labeling recommendations for implantable PNS devices, clarifying the regulatory and clinical landscape. Standardized guidelines reduce uncertainty for device manufacturers and clinicians, facilitating market deployment and reimbursement strategies. For neurotechnology companies and clinical teams, this establishes the framework for demonstrating safety and efficacy required to commercialize and scale peripheral nerve stimulation therapies."
@@ -103,8 +137,8 @@
     "doi": "10.1038/s41593-026-02446-2",
     "url": "https://doi.org/10.1038/s41593-026-02446-2",
     "publishedAt": "2026-09-14T00:00:00.000Z",
-    "pctile": 0.98266798,
-    "fwci": 10.1509,
+    "pctile": 0.98244138,
+    "fwci": 10.018,
     "citedBy": 7,
     "relevance": 9,
     "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
@@ -145,8 +179,8 @@
     "doi": "10.1016/j.neuron.2026.11.003",
     "url": "https://doi.org/10.1016/j.neuron.2026.11.003",
     "publishedAt": "2026-12-01",
-    "pctile": 0.9781595,
-    "fwci": 8.3376,
+    "pctile": 0.97794098,
+    "fwci": 8.2791,
     "citedBy": 9,
     "relevance": 6,
     "significance": ""
@@ -181,8 +215,8 @@
     "doi": "10.1038/s41398-026-04298-7",
     "url": "https://doi.org/10.1038/s41398-026-04298-7",
     "publishedAt": "2026-07-24T00:00:00.000Z",
-    "pctile": 0.9730316,
-    "fwci": 8.4623,
+    "pctile": 0.97227845,
+    "fwci": 8.3454,
     "citedBy": 4,
     "relevance": 7,
     "significance": "This work applies deep brain stimulation to a new psychiatric target (substantia nigra pars reticulata) for treatment-resistant schizophrenia, with acute outcome mapping using connectomics. It represents a clinically meaningful advance in understanding how DBS engages distributed brain networks to suppress symptoms, bridging device implantation with mechanistic circuit analysis. This directional progress in DBS applications and targeting refinement matters to practitioners developing psychiatric neuromodulation protocols."
@@ -221,8 +255,8 @@
     "doi": "10.1371/journal.pbio.3004012",
     "url": "https://doi.org/10.1371/journal.pbio.3004012",
     "publishedAt": "2026-11-03",
-    "pctile": 0.95966536,
-    "fwci": 7.5447,
+    "pctile": 0.95847502,
+    "fwci": 7.4362,
     "citedBy": 3,
     "relevance": 6,
     "significance": ""
@@ -255,8 +289,8 @@
     "doi": "10.1159/000551355",
     "url": "https://doi.org/10.1159/000551355",
     "publishedAt": "2026-11-16T00:00:00.000Z",
-    "pctile": 0.95344562,
-    "fwci": 6.3343,
+    "pctile": 0.9527341,
+    "fwci": 6.259,
     "citedBy": 3,
     "relevance": 7,
     "significance": "MRI-guided focused ultrasound ablation and deep brain stimulation are both established neurotechnologies for movement disorders. This case series investigates whether patients who have undergone permanent ultrasound lesioning can safely receive implanted DBS systems, a clinically important compatibility question. The work directly addresses the hardware, safety protocols, and clinical decision-making required when deploying multiple neurotech modalities sequentially in the same patient."
@@ -291,8 +325,8 @@
     "doi": "10.1073/pnas.2610803123",
     "url": "https://doi.org/10.1073/pnas.2610803123",
     "publishedAt": "2026-11-02",
-    "pctile": 0.94668773,
-    "fwci": 5.7078,
+    "pctile": 0.94565641,
+    "fwci": 5.6408,
     "citedBy": 4,
     "relevance": 6,
     "significance": ""
@@ -320,38 +354,5 @@
     "citedBy": 3,
     "relevance": 6,
     "significance": ""
-  },
-  {
-    "title": "Detecting reading-induced confusion using EEG and eye tracking.",
-    "authors": [
-      "Haojun Zhuang",
-      "Dünya Baradari",
-      "Nataliya Kosmyna",
-      "Arnav Balyan",
-      "Constanze Albrecht",
-      "Stephenie Chen",
-      "Pattie Maes"
-    ],
-    "journal": "Frontiers in Neuroscience",
-    "pmid": "43189362",
-    "doi": "10.3389/fnins.2026.2029849",
-    "url": "https://doi.org/10.3389/fnins.2026.2029849",
-    "publishedAt": "2026-11-30T00:00:00.000Z",
-    "pctile": 0.92385676,
-    "fwci": 4.3188,
-    "citedBy": 3,
-    "relevance": 5,
-    "significance": "This study combines EEG with complementary biosignals to decode a specific cognitive state (confusion) during a naturalistic task. It represents an incremental advance in passive brain monitoring and cognitive assessment using consumer-accessible sensors. While the application is cognitive rather than motor or therapeutic, the work contributes to the growing body of evidence that portable neural sensing can capture meaningful mental states, relevant to consumer BCI and workload monitoring applications.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Eeg_registration.jpg",
-    "image_kind": "photo",
-    "image_subject": "class",
-    "image_credit": "Baburov",
-    "image_license": "CC BY-SA 4.0",
-    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "image_source": "commons",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Eeg_registration.jpg",
-    "image_w": 1280,
-    "image_h": 853,
-    "image_checked_at": "2026-12-16T02:48:50.885Z"
   }
 ]
