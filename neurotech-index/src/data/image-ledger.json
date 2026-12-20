@@ -927,6 +927,12 @@
       "item": "7680f250-5d9b-4269-a20b-e59413ee75c7",
       "image": null,
       "title": "Feasibility of cortical visual neuroprostheses for mobility in blind individuals."
+    },
+    {
+      "date": "2026-12-20",
+      "item": "88f1a749-d83b-4e3c-9216-1992ee8f36ca",
+      "image": null,
+      "title": "Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces"
     }
   ]
 }
