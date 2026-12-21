@@ -48,11 +48,11 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.99811162,
-    "fwci": 27.0578,
+    "pctile": 0.998114,
+    "fwci": 27.0073,
     "citedBy": 29,
     "relevance": 9,
-    "significance": "The Utah array is the workhorse electrode for high-performance brain-computer interfaces, but real-world longevity and reliability data have been scarce. This study provides systematic, longitudinal evidence across multiple users over two decades on how decoding accuracy, array function, and clinical utility hold up over time. For neurotechnology practitioners, this is critical validation of implanted microelectrode technology as a durable platform for BCIs, addressing a major concern about whether these devices can remain functional in patients for years or decades."
+    "significance": "This is a landmark study providing the first systematic, multi-subject assessment of intracortical array longevity, decoding fidelity, and chronic stability over decades. For the neurotechnology field, this data directly validates the viability of long-term neural implants for practical BCI control of cursors and prosthetic limbs, addressing critical questions about reliability, maintenance, and clinical sustainability that have never been answered at this scale before."
   },
   {
     "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
@@ -113,8 +113,8 @@
     "doi": "10.1016/j.neurom.2026.09.002",
     "url": "https://doi.org/10.1016/j.neurom.2026.09.002",
     "publishedAt": "2026-09-17T00:00:00.000Z",
-    "pctile": 0.98756651,
-    "fwci": 15.0055,
+    "pctile": 0.98736765,
+    "fwci": 14.8533,
     "citedBy": 4,
     "relevance": 5,
     "significance": "These consensus guidelines from the North American Neuromodulation Society define indication-specific evidence standards and labeling recommendations for implantable PNS devices, clarifying the regulatory and clinical landscape. Standardized guidelines reduce uncertainty for device manufacturers and clinicians, facilitating market deployment and reimbursement strategies. For neurotechnology companies and clinical teams, this establishes the framework for demonstrating safety and efficacy required to commercialize and scale peripheral nerve stimulation therapies."
