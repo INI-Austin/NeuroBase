@@ -939,6 +939,12 @@
       "item": "ee855509-05ba-44ea-926d-a4e876d310ce",
       "image": null,
       "title": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period."
+    },
+    {
+      "date": "2026-12-22",
+      "item": "45cfc7f2-a64b-4a8a-8f0a-3ce8f181b3c5",
+      "image": null,
+      "title": "CorticAll: A Universal Intracortical Decoder For Communication BCIs"
     }
   ]
 }
