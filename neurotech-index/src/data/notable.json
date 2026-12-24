@@ -27,9 +27,9 @@
     "doi": "10.1093/nsr/nwag466",
     "url": "https://doi.org/10.1093/nsr/nwag466",
     "publishedAt": "2026-08-03",
-    "pctile": 0.99845381,
-    "fwci": 25.6927,
-    "citedBy": 49,
+    "pctile": 0.99845739,
+    "fwci": 25.9612,
+    "citedBy": 50,
     "relevance": 8,
     "significance": ""
   },
@@ -48,8 +48,8 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.99822404,
-    "fwci": 28.1939,
+    "pctile": 0.99820094,
+    "fwci": 27.6446,
     "citedBy": 30,
     "relevance": 5,
     "significance": ""
@@ -277,11 +277,66 @@
     "doi": "10.1038/s41562-026-02581-7",
     "url": "https://doi.org/10.1038/s41562-026-02581-7",
     "publishedAt": "2026-12-21T00:00:00.000Z",
-    "pctile": 0.9943743,
-    "fwci": 16.9251,
+    "pctile": 0.9943276,
+    "fwci": 16.848,
     "citedBy": 13,
     "relevance": 5,
     "significance": ""
+  },
+  {
+    "title": "SlicerRoboTMS: An Open-Source 3D Slicer Extension for Robot-Assisted Transcranial Magnetic Stimulation.",
+    "authors": [
+      "Wenzhi Bai",
+      "Yituo Guo",
+      "Bhaskar Basu",
+      "Andrew Weightman",
+      "Zhenhong Li"
+    ],
+    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "pmid": "43232536",
+    "doi": "10.1109/EMBC60369.2026.11837441",
+    "url": "https://doi.org/10.1109/EMBC60369.2026.11837441",
+    "publishedAt": "2026-07-01T00:00:00.000Z",
+    "pctile": 0.98918919,
+    "fwci": 74.2,
+    "citedBy": 1,
+    "relevance": 5,
+    "significance": "",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Basic_outpatient_TMS_setup_%28cropped%29.jpg/1280px-Basic_outpatient_TMS_setup_%28cropped%29.jpg",
+    "image_kind": "photo",
+    "image_subject": "class",
+    "image_credit": "Technophant",
+    "image_license": "CC BY-SA 4.0",
+    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "image_source": "commons",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Basic_outpatient_TMS_setup_(cropped).jpg",
+    "image_w": 1280,
+    "image_h": 923,
+    "image_checked_at": "2026-12-24T14:31:06.451Z"
+  },
+  {
+    "title": "Simultaneous speech and gesture decoding for multimodal communication in paralysis.",
+    "authors": [
+      "Samantha C Brosler",
+      "Jessie R Liu",
+      "Alexander B Silva",
+      "Irina P Hallinan",
+      "Cady M Kurtz-Miott",
+      "Jonah F B Dunkel Wilker",
+      "Adelyn Tu-Chan",
+      "Karunesh Ganguly",
+      "Edward F Chang"
+    ],
+    "journal": "Nature Neuroscience",
+    "pmid": "42736415",
+    "doi": "10.1038/s41593-026-02446-2",
+    "url": "https://doi.org/10.1038/s41593-026-02446-2",
+    "publishedAt": "2026-09-14T00:00:00.000Z",
+    "pctile": 0.98757077,
+    "fwci": 11.7134,
+    "citedBy": 9,
+    "relevance": 9,
+    "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
   },
   {
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Synapse_IPG.jpg/1280px-Synapse_IPG.jpg",
@@ -321,8 +376,8 @@
     "doi": "10.1016/j.neurom.2026.09.002",
     "url": "https://doi.org/10.1016/j.neurom.2026.09.002",
     "publishedAt": "2026-09-17T00:00:00.000Z",
-    "pctile": 0.98726082,
-    "fwci": 14.6901,
+    "pctile": 0.9871888,
+    "fwci": 14.5161,
     "citedBy": 4,
     "relevance": 5,
     "significance": "These consensus guidelines from the North American Neuromodulation Society define indication-specific evidence standards and labeling recommendations for implantable PNS devices, clarifying the regulatory and clinical landscape. Standardized guidelines reduce uncertainty for device manufacturers and clinicians, facilitating market deployment and reimbursement strategies. For neurotechnology companies and clinical teams, this establishes the framework for demonstrating safety and efficacy required to commercialize and scale peripheral nerve stimulation therapies."
@@ -363,35 +418,11 @@
     "doi": "10.1016/j.neuron.2026.11.003",
     "url": "https://doi.org/10.1016/j.neuron.2026.11.003",
     "publishedAt": "2026-12-01",
-    "pctile": 0.97977979,
-    "fwci": 8.814,
+    "pctile": 0.97940798,
+    "fwci": 8.7077,
     "citedBy": 10,
     "relevance": 6,
     "significance": ""
-  },
-  {
-    "title": "Simultaneous speech and gesture decoding for multimodal communication in paralysis.",
-    "authors": [
-      "Samantha C Brosler",
-      "Jessie R Liu",
-      "Alexander B Silva",
-      "Irina P Hallinan",
-      "Cady M Kurtz-Miott",
-      "Jonah F B Dunkel Wilker",
-      "Adelyn Tu-Chan",
-      "Karunesh Ganguly",
-      "Edward F Chang"
-    ],
-    "journal": "Nature Neuroscience",
-    "pmid": "42736415",
-    "doi": "10.1038/s41593-026-02446-2",
-    "url": "https://doi.org/10.1038/s41593-026-02446-2",
-    "publishedAt": "2026-09-14T00:00:00.000Z",
-    "pctile": 0.97957562,
-    "fwci": 9.216,
-    "citedBy": 7,
-    "relevance": 9,
-    "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
   },
   {
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Tiefe_Hirnstimulation_-_Sonden_RoeSchaedel_ap.jpg",
@@ -430,27 +461,6 @@
     "significance": "This work applies deep brain stimulation to a new psychiatric target (substantia nigra pars reticulata) for treatment-resistant schizophrenia, with acute outcome mapping using connectomics. It represents a clinically meaningful advance in understanding how DBS engages distributed brain networks to suppress symptoms, bridging device implantation with mechanistic circuit analysis. This directional progress in DBS applications and targeting refinement matters to practitioners developing psychiatric neuromodulation protocols."
   },
   {
-    "title": "Inhibiting the right dorsolateral prefrontal cortex selectively enhances unsupervised statistical learning.",
-    "authors": [
-      "Orsolya Pesthy",
-      "Zsuzsanna Viktória Pesthy",
-      "Teodóra Vékony",
-      "Karolina Janacsek",
-      "Dániel Fabó",
-      "Dezso Nemeth"
-    ],
-    "journal": "Cell Reports",
-    "pmid": "42879276",
-    "doi": "10.1016/j.celrep.2026.118123",
-    "url": "https://doi.org/10.1016/j.celrep.2026.118123",
-    "publishedAt": "2026-10-01",
-    "pctile": 0.96034908,
-    "fwci": 6.8425,
-    "citedBy": 5,
-    "relevance": 7,
-    "significance": ""
-  },
-  {
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Basic_outpatient_TMS_setup_%28cropped%29.jpg/1280px-Basic_outpatient_TMS_setup_%28cropped%29.jpg",
     "image_kind": "photo",
     "image_subject": "class",
@@ -484,6 +494,27 @@
     "significance": ""
   },
   {
+    "title": "Inhibiting the right dorsolateral prefrontal cortex selectively enhances unsupervised statistical learning.",
+    "authors": [
+      "Orsolya Pesthy",
+      "Zsuzsanna Viktória Pesthy",
+      "Teodóra Vékony",
+      "Karolina Janacsek",
+      "Dániel Fabó",
+      "Dezso Nemeth"
+    ],
+    "journal": "Cell Reports",
+    "pmid": "42879276",
+    "doi": "10.1016/j.celrep.2026.118123",
+    "url": "https://doi.org/10.1016/j.celrep.2026.118123",
+    "publishedAt": "2026-10-01",
+    "pctile": 0.95886697,
+    "fwci": 6.7275,
+    "citedBy": 5,
+    "relevance": 7,
+    "significance": ""
+  },
+  {
     "title": "The human hippocampus supports auditory coding and multisensory integration.",
     "authors": [
       "Omri Raccah",
@@ -501,39 +532,5 @@
     "citedBy": 3,
     "relevance": 6,
     "significance": ""
-  },
-  {
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Prep_for_Deep_Brain_Stimulation.png",
-    "image_kind": "photo",
-    "image_subject": "class",
-    "image_credit": "Whoisjohngalt",
-    "image_license": "CC BY-SA 4.0",
-    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "image_source": "commons",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Prep_for_Deep_Brain_Stimulation.png",
-    "image_w": 1200,
-    "image_h": 1600,
-    "image_checked_at": "2026-11-19T16:18:41.209Z",
-    "title": "Is It Safe to Have Deep Brain Stimulation after MRI-Guided Focused Ultrasound Ablation? A Report of Three Cases and Review of Literature.",
-    "authors": [
-      "Jason Yuen",
-      "Hassan Khayat",
-      "Fatima A Fakhroo",
-      "Rafael Buongermini",
-      "Jurgen Germann",
-      "Alexandre Boutet",
-      "Alfonso Fasano",
-      "Andres M Lozano"
-    ],
-    "journal": "Stereotactic and Functional Neurosurgery",
-    "pmid": "43038326",
-    "doi": "10.1159/000551355",
-    "url": "https://doi.org/10.1159/000551355",
-    "publishedAt": "2026-11-16T00:00:00.000Z",
-    "pctile": 0.95028243,
-    "fwci": 6.0088,
-    "citedBy": 3,
-    "relevance": 7,
-    "significance": "MRI-guided focused ultrasound ablation and deep brain stimulation are both established neurotechnologies for movement disorders. This case series investigates whether patients who have undergone permanent ultrasound lesioning can safely receive implanted DBS systems, a clinically important compatibility question. The work directly addresses the hardware, safety protocols, and clinical decision-making required when deploying multiple neurotech modalities sequentially in the same patient."
   }
 ]
