@@ -48,8 +48,8 @@
     "doi": "10.1038/s41591-026-04530-3",
     "url": "https://doi.org/10.1038/s41591-026-04530-3",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "pctile": 0.99820094,
-    "fwci": 27.6446,
+    "pctile": 0.99810579,
+    "fwci": 26.9207,
     "citedBy": 30,
     "relevance": 5,
     "significance": ""
@@ -376,8 +376,8 @@
     "doi": "10.1016/j.neurom.2026.09.002",
     "url": "https://doi.org/10.1016/j.neurom.2026.09.002",
     "publishedAt": "2026-09-17T00:00:00.000Z",
-    "pctile": 0.9871888,
-    "fwci": 14.5161,
+    "pctile": 0.98689438,
+    "fwci": 14.3597,
     "citedBy": 4,
     "relevance": 5,
     "significance": "These consensus guidelines from the North American Neuromodulation Society define indication-specific evidence standards and labeling recommendations for implantable PNS devices, clarifying the regulatory and clinical landscape. Standardized guidelines reduce uncertainty for device manufacturers and clinicians, facilitating market deployment and reimbursement strategies. For neurotechnology companies and clinical teams, this establishes the framework for demonstrating safety and efficacy required to commercialize and scale peripheral nerve stimulation therapies."
@@ -461,27 +461,6 @@
     "significance": "This work applies deep brain stimulation to a new psychiatric target (substantia nigra pars reticulata) for treatment-resistant schizophrenia, with acute outcome mapping using connectomics. It represents a clinically meaningful advance in understanding how DBS engages distributed brain networks to suppress symptoms, bridging device implantation with mechanistic circuit analysis. This directional progress in DBS applications and targeting refinement matters to practitioners developing psychiatric neuromodulation protocols."
   },
   {
-    "title": "Inhibiting the right dorsolateral prefrontal cortex selectively enhances unsupervised statistical learning.",
-    "authors": [
-      "Orsolya Pesthy",
-      "Zsuzsanna Viktória Pesthy",
-      "Teodóra Vékony",
-      "Karolina Janacsek",
-      "Dániel Fabó",
-      "Dezso Nemeth"
-    ],
-    "journal": "Cell Reports",
-    "pmid": "42879276",
-    "doi": "10.1016/j.celrep.2026.118123",
-    "url": "https://doi.org/10.1016/j.celrep.2026.118123",
-    "publishedAt": "2026-10-01",
-    "pctile": 0.95886697,
-    "fwci": 6.7275,
-    "citedBy": 5,
-    "relevance": 7,
-    "significance": ""
-  },
-  {
     "title": "Immediate transcranial magnetic stimulation-evoked potentials reveal short-latency intracortical inhibition.",
     "authors": [
       "Lasse Christiansen",
@@ -512,7 +491,28 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Basic_outpatient_TMS_setup_(cropped).jpg",
     "image_w": 1280,
     "image_h": 923,
-    "image_checked_at": "2026-12-25T14:28:20.797Z"
+    "image_checked_at": "2026-12-26T13:57:47.288Z"
+  },
+  {
+    "title": "Inhibiting the right dorsolateral prefrontal cortex selectively enhances unsupervised statistical learning.",
+    "authors": [
+      "Orsolya Pesthy",
+      "Zsuzsanna Viktória Pesthy",
+      "Teodóra Vékony",
+      "Karolina Janacsek",
+      "Dániel Fabó",
+      "Dezso Nemeth"
+    ],
+    "journal": "Cell Reports",
+    "pmid": "42879276",
+    "doi": "10.1016/j.celrep.2026.118123",
+    "url": "https://doi.org/10.1016/j.celrep.2026.118123",
+    "publishedAt": "2026-10-01",
+    "pctile": 0.9583489,
+    "fwci": 6.6499,
+    "citedBy": 5,
+    "relevance": 7,
+    "significance": ""
   },
   {
     "title": "The human hippocampus supports auditory coding and multisensory integration.",

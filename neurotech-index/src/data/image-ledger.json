@@ -963,6 +963,12 @@
       "item": "ca792913-9dbc-497d-8537-394829d4ef9e",
       "image": null,
       "title": "Long-term stimulation and electrochemical assessments for corrosion analysis in cochlear implants."
+    },
+    {
+      "date": "2026-12-26",
+      "item": "a3b38d8f-5e27-41a1-b8d6-49c735750c19",
+      "image": null,
+      "title": "BCI-sift: an automated feature selection toolbox for brain-computer interface applications."
     }
   ]
 }
