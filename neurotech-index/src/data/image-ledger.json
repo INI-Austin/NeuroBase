@@ -969,6 +969,12 @@
       "item": "a3b38d8f-5e27-41a1-b8d6-49c735750c19",
       "image": null,
       "title": "BCI-sift: an automated feature selection toolbox for brain-computer interface applications."
+    },
+    {
+      "date": "2026-12-27",
+      "item": "aacf14cd-e5fc-44d4-bf6a-90d1450db66e",
+      "image": null,
+      "title": "FBINet: A Frequency-Band Interpretable CNN-LSTM for Trustworthy Imagined-Speech EEG Decoding."
     }
   ]
 }
