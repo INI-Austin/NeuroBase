@@ -55,27 +55,6 @@
     "significance": ""
   },
   {
-    "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
-    "authors": [
-      "Cheryl Brandenburg",
-      "Snigdha Srivastava",
-      "Alejandro G Rey Hipolito",
-      "Tao Lin",
-      "Benjamin R Arenkiel",
-      "Roy V Sillitoe"
-    ],
-    "journal": "iScience",
-    "pmid": "42866219",
-    "doi": "10.1016/j.isci.2026.117706",
-    "url": "https://doi.org/10.1016/j.isci.2026.117706",
-    "publishedAt": "2026-09-30",
-    "pctile": 0.99528217,
-    "fwci": 20.8998,
-    "citedBy": 7,
-    "relevance": 7,
-    "significance": ""
-  },
-  {
     "title": "Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania.",
     "authors": [
       "Lianglong Sun",
@@ -277,66 +256,32 @@
     "doi": "10.1038/s41562-026-02581-7",
     "url": "https://doi.org/10.1038/s41562-026-02581-7",
     "publishedAt": "2026-12-21T00:00:00.000Z",
-    "pctile": 0.99523749,
-    "fwci": 18.3074,
+    "pctile": 0.99524097,
+    "fwci": 18.2638,
     "citedBy": 13,
     "relevance": 5,
     "significance": ""
   },
   {
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Basic_outpatient_TMS_setup_%28cropped%29.jpg/1280px-Basic_outpatient_TMS_setup_%28cropped%29.jpg",
-    "image_kind": "photo",
-    "image_subject": "class",
-    "image_credit": "Technophant",
-    "image_license": "CC BY-SA 4.0",
-    "image_license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "image_source": "commons",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Basic_outpatient_TMS_setup_(cropped).jpg",
-    "image_w": 1280,
-    "image_h": 923,
-    "image_checked_at": "2026-12-24T14:31:06.451Z",
-    "title": "SlicerRoboTMS: An Open-Source 3D Slicer Extension for Robot-Assisted Transcranial Magnetic Stimulation.",
+    "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
     "authors": [
-      "Wenzhi Bai",
-      "Yituo Guo",
-      "Bhaskar Basu",
-      "Andrew Weightman",
-      "Zhenhong Li"
+      "Cheryl Brandenburg",
+      "Snigdha Srivastava",
+      "Alejandro G Rey Hipolito",
+      "Tao Lin",
+      "Benjamin R Arenkiel",
+      "Roy V Sillitoe"
     ],
-    "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
-    "pmid": "43232536",
-    "doi": "10.1109/EMBC60369.2026.11837441",
-    "url": "https://doi.org/10.1109/EMBC60369.2026.11837441",
-    "publishedAt": "2026-07-01T00:00:00.000Z",
-    "pctile": 0.98915989,
-    "fwci": 74,
-    "citedBy": 1,
-    "relevance": 5,
+    "journal": "iScience",
+    "pmid": "42866219",
+    "doi": "10.1016/j.isci.2026.117706",
+    "url": "https://doi.org/10.1016/j.isci.2026.117706",
+    "publishedAt": "2026-09-30",
+    "pctile": 0.99522301,
+    "fwci": 20.6752,
+    "citedBy": 7,
+    "relevance": 7,
     "significance": ""
-  },
-  {
-    "title": "Simultaneous speech and gesture decoding for multimodal communication in paralysis.",
-    "authors": [
-      "Samantha C Brosler",
-      "Jessie R Liu",
-      "Alexander B Silva",
-      "Irina P Hallinan",
-      "Cady M Kurtz-Miott",
-      "Jonah F B Dunkel Wilker",
-      "Adelyn Tu-Chan",
-      "Karunesh Ganguly",
-      "Edward F Chang"
-    ],
-    "journal": "Nature Neuroscience",
-    "pmid": "42736415",
-    "doi": "10.1038/s41593-026-02446-2",
-    "url": "https://doi.org/10.1038/s41593-026-02446-2",
-    "publishedAt": "2026-09-14T00:00:00.000Z",
-    "pctile": 0.98757077,
-    "fwci": 11.7134,
-    "citedBy": 9,
-    "relevance": 9,
-    "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
   },
   {
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Synapse_IPG.jpg/1280px-Synapse_IPG.jpg",
@@ -376,11 +321,35 @@
     "doi": "10.1016/j.neurom.2026.09.002",
     "url": "https://doi.org/10.1016/j.neurom.2026.09.002",
     "publishedAt": "2026-09-17T00:00:00.000Z",
-    "pctile": 0.98689438,
-    "fwci": 14.3597,
-    "citedBy": 4,
+    "pctile": 0.99247183,
+    "fwci": 17.8451,
+    "citedBy": 5,
     "relevance": 5,
     "significance": "These consensus guidelines from the North American Neuromodulation Society define indication-specific evidence standards and labeling recommendations for implantable PNS devices, clarifying the regulatory and clinical landscape. Standardized guidelines reduce uncertainty for device manufacturers and clinicians, facilitating market deployment and reimbursement strategies. For neurotechnology companies and clinical teams, this establishes the framework for demonstrating safety and efficacy required to commercialize and scale peripheral nerve stimulation therapies."
+  },
+  {
+    "title": "Simultaneous speech and gesture decoding for multimodal communication in paralysis.",
+    "authors": [
+      "Samantha C Brosler",
+      "Jessie R Liu",
+      "Alexander B Silva",
+      "Irina P Hallinan",
+      "Cady M Kurtz-Miott",
+      "Jonah F B Dunkel Wilker",
+      "Adelyn Tu-Chan",
+      "Karunesh Ganguly",
+      "Edward F Chang"
+    ],
+    "journal": "Nature Neuroscience",
+    "pmid": "42736415",
+    "doi": "10.1038/s41593-026-02446-2",
+    "url": "https://doi.org/10.1038/s41593-026-02446-2",
+    "publishedAt": "2026-09-14T00:00:00.000Z",
+    "pctile": 0.9871872,
+    "fwci": 11.5887,
+    "citedBy": 9,
+    "relevance": 9,
+    "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
   },
   {
     "title": "A precise atlas of the human subcortex.",
@@ -512,7 +481,7 @@
     "image_source_url": "https://commons.wikimedia.org/wiki/File:Basic_outpatient_TMS_setup_(cropped).jpg",
     "image_w": 1280,
     "image_h": 923,
-    "image_checked_at": "2026-12-27T14:20:18.859Z"
+    "image_checked_at": "2026-12-28T17:29:16.413Z"
   },
   {
     "title": "The human hippocampus supports auditory coding and multisensory integration.",
@@ -531,6 +500,29 @@
     "fwci": 6.6603,
     "citedBy": 3,
     "relevance": 6,
+    "significance": ""
+  },
+  {
+    "title": "A neural code for generative speech production in human Wernicke's area.",
+    "authors": [
+      "Alexander B Silva",
+      "Matthew K Leonard",
+      "Patrick W Hullett",
+      "Deborah F Levy",
+      "Catherine Wang",
+      "Duo Xu",
+      "Ilina Bhaya-Grossman",
+      "Edward F Chang"
+    ],
+    "journal": "Science",
+    "pmid": "43056455",
+    "doi": "10.1126/science.aef8963",
+    "url": "https://doi.org/10.1126/science.aef8963",
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "pctile": 0.94503569,
+    "fwci": 5.1505,
+    "citedBy": 4,
+    "relevance": 5,
     "significance": ""
   }
 ]
