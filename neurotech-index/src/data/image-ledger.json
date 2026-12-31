@@ -993,6 +993,12 @@
       "item": "fcf9ebec-249b-4d5f-9066-a3d8c559f38c",
       "image": null,
       "title": "Recording performance and insertion footprint of 3D microelectrodes in retinal explants."
+    },
+    {
+      "date": "2026-12-31",
+      "item": "b7fa0097-f0f3-44da-97eb-424065cb9b1a",
+      "image": null,
+      "title": "BCI-sift: an automated feature selection toolbox for brain-computer interface applications."
     }
   ]
 }

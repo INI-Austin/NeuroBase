@@ -3299,6 +3299,41 @@
       "title": null,
       "why": "unreviewed",
       "at": "2026-12-30"
+    },
+    {
+      "url": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-31"
+    },
+    {
+      "url": "https://mmx.prnewswire.com/media/MS2058665/Emotiv-EPOC-X-and-Donut-Robotics-cinnamon-2-humanoid-robot.jpg?id=OA3145017&p=facebook",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-31"
+    },
+    {
+      "url": "https://www.simcoereformer.ca/wp-content/uploads/sites/19/2026/12/lumimind-ces-2027.jpeg",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-31"
+    },
+    {
+      "url": "https://www.medicaldesignandoutsourcing.com/wp-content/uploads/2026/12/Archimedes-Barostent-2.jpg",
+      "item": null,
+      "title": null,
+      "why": "unreviewed",
+      "at": "2026-12-31"
+    },
+    {
+      "url": "https://spectrum.ieee.org/media-library/image.png?id=68993448&width=1200&height=600&coordinates=0%2C304%2C0%2C305",
+      "item": "0a3d87d0-8933-4f6e-b497-a36553a1bfb8",
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "why": "the photograph this outlet ran",
+      "at": "2026-12-31"
     }
   ],
   "note": "Picture decisions made by looking at the picture, and the queue of pictures still waiting for one. Written by the daily reviewer (neurotech-index/docs/home-image-review.md) and read by scripts/lib/review.js. No script in this repo calls a model API; this file is where the judgement comes from. Unreviewed means no."
