@@ -999,6 +999,12 @@
       "item": "b7fa0097-f0f3-44da-97eb-424065cb9b1a",
       "image": null,
       "title": "BCI-sift: an automated feature selection toolbox for brain-computer interface applications."
+    },
+    {
+      "date": "2027-01-01",
+      "item": "568322b1-3741-479d-9ddc-00ff04555b83",
+      "image": null,
+      "title": "Decoding intended actions and targets using large language models in a multimodal brain-computer interface."
     }
   ]
 }
