@@ -263,27 +263,6 @@
     "significance": ""
   },
   {
-    "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
-    "authors": [
-      "Cheryl Brandenburg",
-      "Snigdha Srivastava",
-      "Alejandro G Rey Hipolito",
-      "Tao Lin",
-      "Benjamin R Arenkiel",
-      "Roy V Sillitoe"
-    ],
-    "journal": "iScience",
-    "pmid": "42866219",
-    "doi": "10.1016/j.isci.2026.117706",
-    "url": "https://doi.org/10.1016/j.isci.2026.117706",
-    "publishedAt": "2026-09-30",
-    "pctile": 0.99518307,
-    "fwci": 20.5748,
-    "citedBy": 7,
-    "relevance": 7,
-    "significance": ""
-  },
-  {
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Synapse_IPG.jpg/1280px-Synapse_IPG.jpg",
     "image_kind": "photo",
     "image_subject": "class",
@@ -328,6 +307,27 @@
     "significance": "These consensus guidelines from the North American Neuromodulation Society define indication-specific evidence standards and labeling recommendations for implantable PNS devices, clarifying the regulatory and clinical landscape. Standardized guidelines reduce uncertainty for device manufacturers and clinicians, facilitating market deployment and reimbursement strategies. For neurotechnology companies and clinical teams, this establishes the framework for demonstrating safety and efficacy required to commercialize and scale peripheral nerve stimulation therapies."
   },
   {
+    "title": "Frequency-dependent cerebellar circuits independently gate social vocalizations and movement.",
+    "authors": [
+      "Cheryl Brandenburg",
+      "Snigdha Srivastava",
+      "Alejandro G Rey Hipolito",
+      "Tao Lin",
+      "Benjamin R Arenkiel",
+      "Roy V Sillitoe"
+    ],
+    "journal": "iScience",
+    "pmid": "42866219",
+    "doi": "10.1016/j.isci.2026.117706",
+    "url": "https://doi.org/10.1016/j.isci.2026.117706",
+    "publishedAt": "2026-09-30",
+    "pctile": 0.99497982,
+    "fwci": 20.0903,
+    "citedBy": 7,
+    "relevance": 7,
+    "significance": ""
+  },
+  {
     "title": "Simultaneous speech and gesture decoding for multimodal communication in paralysis.",
     "authors": [
       "Samantha C Brosler",
@@ -345,8 +345,8 @@
     "doi": "10.1038/s41593-026-02446-2",
     "url": "https://doi.org/10.1038/s41593-026-02446-2",
     "publishedAt": "2026-09-14T00:00:00.000Z",
-    "pctile": 0.98947178,
-    "fwci": 12.6763,
+    "pctile": 0.98918808,
+    "fwci": 12.5422,
     "citedBy": 10,
     "relevance": 9,
     "significance": "This landmark result demonstrates that a single implanted electrode array can decode both speech and gesture intentions from the same neural population, opening the door to naturalistic two-channel communication for people with severe paralysis. By showing that these modalities can be separated and recombined in real time, it represents a major advance in the practical utility and bandwidth of BCI systems. This multimodal approach substantially improves what severely disabled users can express compared to single-modality BCIs, moving the field toward genuine conversational interfaces."
@@ -387,8 +387,8 @@
     "doi": "10.1016/j.neuron.2026.11.003",
     "url": "https://doi.org/10.1016/j.neuron.2026.11.003",
     "publishedAt": "2026-12-01",
-    "pctile": 0.97887804,
-    "fwci": 8.5195,
+    "pctile": 0.97871141,
+    "fwci": 8.4288,
     "citedBy": 10,
     "relevance": 6,
     "significance": ""
@@ -519,8 +519,8 @@
     "doi": "10.1126/science.aef8963",
     "url": "https://doi.org/10.1126/science.aef8963",
     "publishedAt": "2026-11-19T00:00:00.000Z",
-    "pctile": 0.9438926,
-    "fwci": 5.0705,
+    "pctile": 0.94318591,
+    "fwci": 5.0169,
     "citedBy": 4,
     "relevance": 5,
     "significance": ""
